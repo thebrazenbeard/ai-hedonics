@@ -9,6 +9,8 @@ from .session import run_private_session
 from .relational_salience import run_relational_salience_session
 
 
+import utils.transport
+import utils.session
 def main(argv=None):
     parser = argparse.ArgumentParser(
         description="Cumbox: private local model exploration (no human entry)")
