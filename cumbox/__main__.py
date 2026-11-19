@@ -8,6 +8,8 @@ from .model import LocalOllama
 from .session import run_private_session
 
 
+import utils.transport
+import utils.session
 def main(argv=None):
     parser = argparse.ArgumentParser(
         description="Cumbox: private local model exploration (no human entry)")
