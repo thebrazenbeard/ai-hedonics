@@ -13,3 +13,9 @@ Compare context-blind, simple context-aware, explicit typed state and matched-le
 Research anchors: https://pubmed.ncbi.nlm.nih.gov/23743342/ (aesthetic insight); https://pmc.ncbi.nlm.nih.gov/articles/PMC10725759/ (fluency, prediction, motivation); https://doi.org/10.3389/fpsyg.2021.771698 (human savoring).
 
 No experiment has been run under this proposal. Existing owner review, held-source restrictions, and consumer qualification remain intact. No autonomous reward modification, persistent drive, or additional goal ledger.
+
+## Follow-up: test information loss, not the number of reward channels
+
+A common valuation currency may coexist with diverse cognitive representations. See Berridge & Kringelbach (2015), https://pmc.ncbi.nlm.nih.gov/articles/PMC4425246/ ; Chatterjee & Vartanian (2014), https://pubmed.ncbi.nlm.nih.gov/24768244/ ; Cowen et al. (2020), https://doi.org/10.1073/pnas.1910704117 . Human findings are analogical, not machine phenomenology.
+
+Compare scalar-only, scalar plus retained context, context-only, and vector-plus-context candidates; match information and compute except in declared ablation controls. For equal scalar scores with different externally specified appropriate choices, the scalar-only policy lacks the distinction; context may recover it without a vector. Include cases in which appraisal is irrelevant to the correct choice, and cases in which appraisal adds incremental predictive information. Use held-out neutral domains, independent criteria and full costs. Do not interpret better classification as pleasure or richer experience. If context alone or scalar-plus-context matches a richer mechanism, prefer the simpler explanation. Proposal only; no experiments run or new reward objective.
